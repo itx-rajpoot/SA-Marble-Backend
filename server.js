@@ -56,7 +56,7 @@ process.on('unhandledRejection', (reason, promise) => {
 });
 
 const PORT = process.env.PORT || 4000;
-const MONGO = process.env.MONGODB_URI || 'mongodb+srv://aivstudios:aivstudios%40123@sa-marble.speltli.mongodb.net/';
+const MONGO = process.env.MONGODB_URI;
 
 mongoose.connect(MONGO, { useNewUrlParser: true, useUnifiedTopology: true })
   .then(() => console.log('MongoDB connected'))
